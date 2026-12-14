@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "my-mcp-server-635b2bc1": {
+      "tools": [
+        "*"
+      ],
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp"
+    },
+    "microsoft/playwright-mcp": {
+      "tools": [
+        "*"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  }
+}
